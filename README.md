@@ -24,7 +24,7 @@ panggilan    : Man
 sapaan       : Halo cuy! Gw nama gw Arman, kepanjangan Armansyah, dipanggilnya Man
 domisili     : Kec. Tambun Selatan, Kab. Bekasi, Jawa Barat
 fokus        : Web Development, Scripting & Automation
-tags         : PEMAIN DARI 2018 | SOLO PLAYER | PERNAH OPEN WAR DI TEAM NULL404
+tags         : | TEAM NULL404 |
 ```
 
 <p align="center">
