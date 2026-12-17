@@ -5,7 +5,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=750&height=55&lines=Halo+cuy!+Gw+nama+gw+Arman%2C+kepanjangan+Armansyah;Biasa+dipanggil+Man+%F0%9F%94%A5;Tambun+Selatan+%E2%80%A2+Kab.+Bekasi+%E2%80%A2+Jawa+Barat;HTML+%E2%86%92+JavaScript+%E2%86%92+Node.js+%E2%86%92+Python+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=750&height=55&lines=Halo+cuy!++nama+gw+Arman%2C+kepanjangan+Armansyah;Biasa+dipanggil+Man+%F0%9F%94%A5;Tambun+Selatan+%E2%80%A2+Kab.+Bekasi+%E2%80%A2+Jawa+Barat;HTML+%E2%86%92+JavaScript+%E2%86%92+Node.js+%E2%86%92+Python+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
@@ -21,7 +21,7 @@
 ```yaml
 nama_lengkap : Armansyah
 panggilan    : Man
-sapaan       : Halo cuy! Gw nama gw Arman, kepanjangan Armansyah, dipanggilnya Man
+sapaan       : Halo cuy! nama gw Arman, kepanjangan Armansyah, dipanggilnya Man
 domisili     : Kec. Tambun Selatan, Kab. Bekasi, Jawa Barat
 fokus        : Web Development, Scripting & Automation
 tags         : | TEAM NULL404 |
