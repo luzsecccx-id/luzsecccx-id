@@ -56,7 +56,7 @@ tags         : | TEAM NULL404 |
 
 ---
 
-### 1 USD ke Rupiah (IDR)
+
 
 <div align="center">
   <img src="https://img.shields.io/badge/1%20USD%20%3D-Rp%2018.395%2C00%20IDR-00ff66?style=for-the-badge&logo=cashapp&logoColor=0d1117&labelColor=0d1117" alt="USD to IDR" />
